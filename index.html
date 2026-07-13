@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hallo Kawan</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#4facfe,#00f2fe);
+        }
+
+        .card{
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,.2);
+            max-width:500px;
+            width:90%;
+        }
+
+        h1{
+            color:#0077ff;
+            font-size:clamp(2rem,5vw,3rem);
+            margin-bottom:15px;
+        }
+
+        p{
+            color:#555;
+            font-size:1.1rem;
+            margin-bottom:25px;
+        }
+
+        button{
+            padding:12px 25px;
+            border:none;
+            border-radius:10px;
+            background:#0077ff;
+            color:white;
+            font-size:1rem;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        button:hover{
+            background:#005fd1;
+            transform:scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1 id="judul">Hallo Kawan Anjing 👋</h1>
+    <p>Selamat datang ke website pertama saya!</p>
+
+    <button onclick="sapa()">Klik Saya</button>
+</div>
+
+<script>
+function sapa(){
+    document.getElementById("judul").innerHTML = "Semoga Hari Kamu Menyenangkan 😊";
+    alert("Hallo Kawan! Terima kasih kerana melawat website ini.");
+}
+</script>
+
+</body>
+</html>
